@@ -3,6 +3,7 @@
   <h1>SchemeSathi</h1>
   <p><strong>Find government schemes in India and prepare to apply with confidence.</strong></p>
   <p>English and Hindi · 100 scheme entries · Official source links</p>
+  <p><a href="https://schemesathi-6gks.onrender.com/"><strong>Launch live demo ↗</strong></a></p>
 </div>
 
 ## Overview
