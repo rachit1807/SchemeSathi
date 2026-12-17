@@ -1,0 +1,13 @@
+{
+  "scholarship":{"en":"Scholarships","hi":"छात्रवृत्तियाँ"},
+  "farmer":{"en":"Farmers","hi":"किसान"},
+  "women":{"en":"Women and families","hi":"महिलाएँ और परिवार"},
+  "health":{"en":"Health","hi":"स्वास्थ्य"},
+  "education":{"en":"Education","hi":"शिक्षा"},
+  "housing":{"en":"Housing","hi":"आवास"},
+  "employment":{"en":"Employment","hi":"रोज़गार"},
+  "pension":{"en":"Pensions","hi":"पेंशन"},
+  "business":{"en":"Business and loans","hi":"व्यवसाय और ऋण"},
+  "disability":{"en":"Disability support","hi":"दिव्यांग सहायता"},
+  "senior":{"en":"Senior citizens","hi":"वरिष्ठ नागरिक"}
+}

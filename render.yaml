@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: schemesathi-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: schemesathi-db
+          property: connectionString
+
+databases:
+  - name: schemesathi-db
+    plan: free
+    databaseName: schemesathi
